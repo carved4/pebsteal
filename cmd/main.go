@@ -1,6 +1,6 @@
 package main
 
-import "pebsteal/pkg/peb"
+import "github.com/carved4/pebsteal/pkg/peb"
 
 func main() {
 	peb.DumpPEB()
